@@ -1,0 +1,22 @@
+# Eben Aplique — Protótipo web offline
+
+## Conteúdo
+- index.html: aplicativo
+- manifest.webmanifest: configuração instalável (PWA)
+- sw.js: cache offline
+- icon.svg: ícone
+
+## Como testar
+1. Extraia o ZIP.
+2. Publique a pasta em um serviço de hospedagem estática com HTTPS (por exemplo, domínio da Eben Agro ou hospedagem compatível).
+3. Abra o endereço no Chrome/Edge/Android com internet uma primeira vez.
+4. Escolha "Instalar aplicativo" ou "Adicionar à tela inicial".
+5. Depois da primeira carga, abra o aplicativo sem internet para testar o cache.
+
+Importante: service workers e instalação PWA exigem HTTPS (exceto localhost). Abrir index.html diretamente como arquivo não ativa o modo offline instalável.
+
+## Limites desta versão
+- Receitas e checklist ficam no armazenamento local do navegador/dispositivo.
+- Não há sincronização entre dispositivos nem conta de usuário.
+- Os cálculos são matemáticos e não recomendam doses, misturas ou ordem de adição.
+- Antes de uso comercial, é necessário validar fórmulas, interface, segurança, privacidade, compatibilidade móvel e requisitos legais com responsáveis técnicos.

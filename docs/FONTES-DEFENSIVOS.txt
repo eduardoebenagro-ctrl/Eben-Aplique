@@ -1,0 +1,15 @@
+EBEN APLIQUE — FONTES DA BIBLIOTECA INICIAL
+
+Portal CELEPAR / ADAPAR — pesquisa interativa:
+https://celepar07web.pr.gov.br/agrotoxicos/facapesquisa.asp
+
+Página ADAPAR — Agrotóxicos no Paraná, lista e bulas:
+https://www.adapar.pr.gov.br/Pagina/Agrotoxicos-no-Parana
+
+Lista ADAPAR aptos para comércio e uso no Paraná, atualização 19/11/2026:
+https://www.adapar.pr.gov.br/sites/adapar/files/documento/2026-11/lista_1.pdf
+
+Lista ADAPAR aptos para comércio e uso no Paraná, atualização 06/11/2026:
+https://www.adapar.pr.gov.br/sites/adapar/files/documento/2026-11/lista.pdf
+
+A biblioteca embarcada é uma AMOSTRA PARCIAL de produtos localizados nas listagens acima, não uma extração integral ou sincronização automática do cadastro. As informações podem mudar. Antes de uso, consultar o sistema oficial para situação atual, restrições, bula, cultura, alvo, modalidade de aplicação e demais condições. Não utilizar os dados da amostra como recomendação de uso ou dose.
